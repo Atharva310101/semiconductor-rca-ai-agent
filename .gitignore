@@ -1,0 +1,24 @@
+# Python Virtual Environment
+venv/
+
+# Secret Keys
+.env
+
+# --- IGNORE ALL LARGE DATA AND MODELS ---
+data/raw/
+data/processed/
+data/synthetic/
+models/
+# ------------------------------------
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# IDE and OS files
+.vscode/
+.DS_Store
+
+# Temporary files
+temp_sample_image.png
+.ipynb_checkpoints/
