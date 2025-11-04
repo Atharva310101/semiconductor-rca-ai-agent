@@ -25,47 +25,6 @@ Manually correlating these two data sources is slow, difficult, and requires imm
 *   **Custom Machine Learning:** Includes a custom-trained **PyTorch CNN model** that serves as the agent's "vision," capable of classifying complex defect patterns with high accuracy.
 *   **Interactive Web UI:** A clean, professional user interface built with **Streamlit** allows a user to load a case and receive the agent's final, synthesized report.
 ---
-## 🏗️ System Architecture
-
-The project is built on a modular, multi-layered architecture, separating the UI, agent logic, tools, and data.
-
-```mermaid
-graph TD
-    A[User via Streamlit UI] --> B{Agent Orchestrator (LangGraph)};
-    
-    B --> C[Tool 1: Vision Tool];
-    B --> D[Tool 2: Data Analysis Tool];
-    B --> E[Tool 3: Knowledge Base (RAG)];
-    
-    C --> F[PyTorch CNN Model (.pth)];
-    D --> G[Synthetic Test Logs (.csv)];
-    E --> H[Vector Database (ChromaDB)];
-    
-    B --> I[LLM "Brain" (Google Gemini)];
-    
-    I --> B;
-
-    subgraph "Frontend"
-        A
-    end
-    
-    subgraph "Backend: Agentic Core"
-        B
-        I
-    end
-    
-    subgraph "Backend: Tool Belt"
-        C
-        D
-        E
-    end
-    
-    subgraph "Backend: Data & Model Assets"
-        F
-        G
-        H
-    end
-```
 
 ## 🛠️ Tech Stack
 
@@ -149,7 +108,7 @@ Follow these steps to set up and run the project locally.
 
 ### 2. Clone the Repository
 ```bash
-git clone <your-repository-url>
+git clone [<your-repository-url>](https://github.com/Atharva310101/semiconductor-rca-ai-agent)
 cd multi-modal-agent
 ```
 
